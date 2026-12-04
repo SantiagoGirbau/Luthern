@@ -3,6 +3,22 @@ aliases:
 tags:
   - Sesión
 ---
+**El cruce en el bosque** 
+Después del cruce tenso con Mano de Sangre, llegaron Silas, Amaranta y el grupo de Lyra Torie (Susurro del Mar) justo a tiempo para darles una mano. Silas arregló compartirles el mapa a cambio de la ayuda, así que terminaron yendo todos juntos hacia las Ruinas Antiguas.
+
+**Las Ruinas Antiguas** Siguieron las indicaciones raras del mapa por el Sector Onírico (sin mirar atrás) hasta que de golpe aparecieron frente a las ruinas: una torre gigante cuya punta siempre coincidía con el horizonte y tres murallas súper finas pero impenetrables, con runas aborígenes que solo Aslan entendió. Adentro sintieron un olor limpio y raro, y juntaron las Piedras Fosforescentes sin mucho problema.
+**El ataque de Avaricia** A la vuelta, mientras los dos grupos charlaban, el bosque quedó en silencio total y pasó volando una silueta blanca y verde a una velocidad imposible: Avaricia, el Terror del Cielo. Los cubrió un miasma verde fresco que empezó a meterse en todo lo vivo y lo muerto alrededor. Silas y Lyra les gritaron que corrieran sin mirar atrás. Cuando la bestia aterrizó herida, Silas noqueó a Lyra de un golpe, se la tiró a Rurik para que se fueran todos y se quedó solo enfrentándola, prometiéndole a [[Pado|Edric]] que no iba a morir.
+**Llegada a Thes’Burrow** Corrieron hacia el norte hasta salir del Bosque Umbrío y llegaron a Thes’Burrow, un pueblito pintoresco lleno de gente de razas bestiales. Ahí se cruzaron con un grupo de aventureras llamado Nueva Baza (Sam, Enea, Mahala y Eigy), que los guiaron hasta la casa de Fiddle.
+Fiddle se reencontró con Prim y su familia frente al altar que le habían armado pensando que estaba muerto —primero abrazo, después 43 piñas en el estómago. También fueron a ver a la esposa de Bucker; ahí el alma de Bucker poseyó a Edric por un momento para despedirse de ella por última vez y al fin descansar en paz. Antes de irse, ella les dijo que buscaran a Marielle Lonac, que podía saber más sobre las runas de las ruinas.
+Al día siguiente, después de pasar un rato con la familia de Prim, arreglaron con Nueva Baza para viajar juntos aprovechando que ellas conocían bien cómo cruzar el bosque. Partieron hacia el norte, rumbo a una ciudad enorme con puerto de aerobarcos, para poder cruzar hacia el este.
+
+Sesión 6.md
+
+
 Llegan a [[HighBoard]] 
 
-![[Pasted image 20261204163658.png]]
+(Descripción de [[HighBoard]])
+
+Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo 
+
+-¡Las bestias! ¡Ya vienen las bestias! 
