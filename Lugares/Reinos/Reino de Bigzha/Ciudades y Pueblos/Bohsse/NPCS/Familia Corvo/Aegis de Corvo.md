@@ -24,11 +24,13 @@ Así que actué como si fuese un guerrero mudo.
 Cuando llegamos a Thole, en el mercado de esclavos no estuve mucho tiempo, luego de un día en ese lugar, Sam, Enea y Mahla, que habían sido vendidas y liberadas por un hombre muy bueno de un monasterio decidieron gastar lo que este hombre les había dado para huir de Thole en comprarme a mí. En el instante que retiraron mis cadenas fluyó sangre. 
 No quedó un solo esclavista en pie ni esclavo atado.
 
-Así fue que fundamos ([[Nueva Baza]]) 
+Así fue que fundamos ([[Nueva Baza]]) y empezamos a aventurar.
+
+En realidad nuestro verdadero objetivo es seguir a [[Las 8 bestias capitales.|Las Bestias]] y rastrear y estudiar su comportamiento. Todas hemos perdido algo por esos monstruos.
 
 ![[Aegis de Corvo2.png]]
 									[[Aegis]] Hoy.
 									
-Sam MEdio elfo rubia Nacio en [[Reino de Thole|Thole]] particiopó la [[Guerra del Norte]] 
-Enea Regordeta pelo marron
-Mahla Raza bestial indetermina
+Sam MEdio elfo rubia Nacio en [[Reino de Thole|Thole]] particiopó la [[Guerra del Norte]]. Avaricia se comió a su pelotón.
+Enea Regordeta pelo marron. Gula destruyó la montaña en la que vivía
+Mahla Raza bestial indetermina. Perdió un juego contra [[Lujuria]].

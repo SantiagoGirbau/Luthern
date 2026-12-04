@@ -2,6 +2,7 @@
 aliases:
   - Grupo de Aegis
   - Grupo de chicas
+  - La Nueva Baza
 tags:
   - Agrupación
   - Party

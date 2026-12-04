@@ -189,6 +189,18 @@ Luego de un abrazo le mete 43 piñas en el estómago
 ¿¿POR QUE NO VOLVISTE A CASA IMBÉCIL??
 
 
-Además se quedaron un rato, conocieron a un grupo de aventureras DONDE ESTÁN SUS NOMBRES DIOSS
-
+Además se quedaron un rato, conocieron a un grupo de aventureras:
 Sam, Enea, Mahala, Eigy
+
+Cuyo grupo se llama [[Nueva Baza]] 
+
+Fiddle fue a visitar a la mujer de [[Lugares/Reinos/Reinos del Norte/Reino de Thole/Ciudades y pueblos/Thes'Burrow/Bucker Tropp|Bucker]] y fue ahí que el alma de Bucker se mostró poseyendo a [[Pado|Edric]] y hablando una última vez con su esposa.
+
+Ahora su alma descansa en paz en el altar hecho por ella.
+
+Ella los dirigió a [[Marielle Lonac]] que podría saber más acerca de las runas que encontraron en [[Ruinas Antiguas|Las Ruinas]].
+
+Luego de eso volvieron y pasaron tiempo con [[Lugares/Reinos/Reinos del Norte/Reino de Thole/Ciudades y pueblos/Thes'Burrow/Primrose de Dirtpaws|Prim]] y su familia. Al día siguiente organizaron con [[Nueva Baza|La Nueva Baza]] para que les den una mano ya que ellas tienen experiencia cruzando el bosque.
+
+Se dirigen al norte a una ciudad (Sin nombre) donde hay un puerto de Aerobarcos que los llevará al este, donde es más fácil cruzar.
+
