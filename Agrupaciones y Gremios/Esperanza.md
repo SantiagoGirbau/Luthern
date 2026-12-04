@@ -3,6 +3,7 @@ aliases:
   - Grupo Esperanza
 tags:
   - Agrupación
+  - Party
 Estado: Pobre
 ---
 Es el grupo de 10 miembros que mandó [[Biggsa|Biggs]] a tratar de matar a [[Pereza]], pero fue interceptado por [[Avaricia]] antes. Lograron quitarle un ojo, pero murieron 4 de ellos.

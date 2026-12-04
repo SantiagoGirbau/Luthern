@@ -4,6 +4,7 @@ aliases:
   - Party de Lyra
 tags:
   - Agrupación
+  - Party
 Estado: Pobre
 ---
 Es el grupo bajo la tutela de [[Lyra Torie]] 

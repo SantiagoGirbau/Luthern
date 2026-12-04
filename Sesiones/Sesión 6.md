@@ -180,10 +180,15 @@ Si Fiddle no se oculta suelta la olla que tiene con cuidado de no derramar nada 
 
 Los niños ya estaban entrando así que no lo ven por un ratito.
 
-Luego se acercará a Fiddle, lo agarrará de la pata y le dirá/
+Luego se acercará a Fiddle, lo agarrará de la pata y le dirá
 
 Estas... Vivo? mientras llora en silencio.
 
 Luego de un abrazo le mete 43 piñas en el estómago 
 
 ¿¿POR QUE NO VOLVISTE A CASA IMBÉCIL??
+
+
+Además se quedaron un rato, conocieron a un grupo de aventureras DONDE ESTÁN SUS NOMBRES DIOSS
+
+Sam, Enea, Mahala, Eigy

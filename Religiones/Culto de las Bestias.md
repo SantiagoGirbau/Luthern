@@ -1,0 +1,1 @@
+Un grupo de seguidores/fanáticos de las bestias que creen que si las bestias desaparecen el mundo se detendrá, que las bestias son los engranajes que ponen en moción la maquinaria del tiempo.

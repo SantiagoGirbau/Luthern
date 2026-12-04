@@ -9,6 +9,7 @@ aliases:
   - Bruna "Martillo" Valen
 tags:
   - Agrupación
+  - Party
 Estado: Aceptable
 ---
 El grupo bajo la tutela de Thorne mercenario conocido como **Mano de Sangre** y dirigido por Thorne es infame por su brutalidad y eficiencia. Aceptan los contratos del Sindicato que otros grupos consideran demasiado violentos o moralmente cuestionables.
