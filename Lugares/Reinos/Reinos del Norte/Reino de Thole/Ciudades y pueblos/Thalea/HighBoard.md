@@ -11,4 +11,9 @@ En las partes altas de la ciudad viven la gente pudiente y habilidosa, monasteri
 
 Debajo de toda esta gigantesca infraestructura, vive la clase baja en la oscuridad.
 
+Al bajar el escenario cambia, Abajo existe un sistema enorme de túneles habitados por la parte social baja de la ciudad.
+
+El lugar es completamente diferente, residuos por todos lados, gente en situación de calle, drogadictos, venta de armas, esclavos, prostitución...
+
+
 ![[Pasted image 20261204163658.png]]

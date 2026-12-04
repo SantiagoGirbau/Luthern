@@ -21,4 +21,15 @@ Llegan a [[HighBoard]]
 
 Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo 
 
--¡Las bestias! ¡Ya vienen las bestias! 
+-¡Las bestias! ¡Ya vienen las bestias! Agarrará a uno del grupo y le dirá: No debes molestar a las bestias, porque son las que mantienen el mecanismo del tiempo funcionando.
+
+Luego se pierde en locura y vuelve a gritar.
+
+Sam dice: Siempre es así aquí... Vamos, necesitamos documentos para ustedes.
+
+Caminan por la espectacular ciudad hasta llegar a una simple escalera de mano que desciende hacia un canal.
+
+Al bajar el escenario cambia, Abajo existe un sistema enorme de túneles habitados por la parte social baja de la ciudad.
+
+El lugar es completamente diferente, residuos por todos lados, gente en situación de calle, drogadictos, venta de armas, esclavos, prostitución...
+
