@@ -1,1 +1,1 @@
-Madre de [[Monique de Bucker]] Sabrá mas sobre runas de las ruinas.
+Madre de [[Monique de Bucker]] Sabrá mas sobre runas de las ruinas. Se encuentra en [[Reino de Austris|Austris]]

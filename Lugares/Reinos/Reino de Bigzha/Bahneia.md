@@ -1,0 +1,1 @@
+Ciudad destruída por el ataque de Ira, De ahí provienen [[Silas Corvo]] y [[Aegis de Corvo]].
