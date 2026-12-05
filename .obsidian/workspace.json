@@ -150,7 +150,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "aeg",
+                "query": "Lune",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -174,7 +174,8 @@
               "title": "Marcadores"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -345,7 +346,7 @@
       "fantasy-content-generator:Fantasy Generators": false
     }
   },
-  "active": "8781be7bfdbf233f",
+  "active": "ac16fa394ef81922",
   "lastOpenFiles": [
     "Anillo de celos Quickened.png",
     "Objetos Hombrew/Objetos Mágicos/Otros/Anillo de celos Sublte Spell.md",
