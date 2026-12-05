@@ -66,5 +66,8 @@ Polvo de hadas 5G el gramo.
 
 -También Tengo una Haversack ligeramente manchada de sangre 400G
 
+Les dicen qué buscan
+
 Entra otro tipo a la tienda, encapuchado y con el símbolo del [[Culto de las Bestias]] tatuado en el hombro
 
+No dice nada hasta que Durvan les dice "Esperen un segundo..."
