@@ -14,6 +14,4 @@ Una religión originada de los [[Reinos del Norte]]. Es una creencia muy antigua
 
 ||El Sol Eterno en realidad es una Deidad muy diferente a las convencionales. No le importan sus seguidores ni nada, no es siquiera sentiente. Solo es una entidad cuyo poder es inimaginable y cualquiera que se bañe en su luz será inmediatamente desintegrado.||
 
-
-
-
+![[Pasted image 20261204231139.png]]
