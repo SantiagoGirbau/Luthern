@@ -37,5 +37,9 @@ El lugar es completamente diferente, residuos por todos lados, gente en situaci�
 
 Alguna mujer se acerca a Aslan y le dice "Quieres pasar un buen rato sin armadura Guapetón?" Aslan probablemente la rechaza y luego va a [[Agustin|Hasta]] ¿Y tu, te quieres divertir? Eso va a estar gracioso.
 
-Pasan por un mercado de esclavos, tienen a un par de hombres colgados de cadenas del techo atados y a una mujer atada al piso. El dueño de la tienda 
+Pasan por un mercado de esclavos, tienen a un par de hombres colgados de cadenas del techo atados y a una mujer atada al piso. El dueño de la tienda los mira pasar pero no les ofrece nada ni les da la hora.
+
+Este lugar apesta. A desagüe, mierda, porro, semen seco y barro.
+
+
 
