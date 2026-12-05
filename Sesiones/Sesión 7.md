@@ -21,11 +21,13 @@ Llegan a [[HighBoard]]
 
 Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo 
 
--¡Las bestias! ¡Ya vienen las bestias! Agarrará a uno del grupo y le dirá: No debes molestar a las bestias, porque son las que mantienen el mecanismo del tiempo funcionando.
+-¡Las bestias! ¡Ya vienen las bestias! Agarrará a uno del grupo y le dirá: No El Gran [[Reino de Bigzha|Bigssa]] se equivo A las bestias no se las toca, porque son las que mantienen el mecanismo del tiempo funcionando.
 
 Luego se pierde en locura y vuelve a gritar.
 
 Sam dice: Siempre es así aquí... Vamos, necesitamos documentos para ustedes.
+
+Pueden tratar de hacerlo por derecha o comprarlos, Todos los documentos costarán unos ¿50 de oro?
 
 Caminan por la espectacular ciudad hasta llegar a una simple escalera de mano que desciende hacia un canal.
 
@@ -33,5 +35,7 @@ Al bajar el escenario cambia, Abajo existe un sistema enorme de túneles habitad
 
 El lugar es completamente diferente, residuos por todos lados, gente en situación de calle, drogadictos, venta de armas, esclavos, prostitución...
 
+Alguna mujer se acerca a Aslan y le dice "Quieres pasar un buen rato sin armadura Guapetón?" Aslan probablemente la rechaza y luego va a [[Agustin|Hasta]] ¿Y tu, te quieres divertir? Eso va a estar gracioso.
 
+Pasan por un mercado de esclavos, tienen a un par de hombres colgados de cadenas del techo atados y a una mujer atada al piso. El dueño de la tienda 
 
