@@ -19,9 +19,9 @@ Llegan a [[HighPort]]
 
 (Descripción de [[HighPort]])
 
-Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo 
+Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo. Varios de estos locos tienen el símbolo del [[Culto de las Bestias]] tatuado o pintado en el pecho.
 
--¡Las bestias! ¡Ya vienen las bestias! Agarrará a uno del grupo y le dirá: No El Gran [[Reino de Bigzha|Bigssa]] se equivo A las bestias no se las toca, porque son las que mantienen el mecanismo del tiempo funcionando.
+-¡Las bestias! ¡Ya vienen las bestias! Agarrará a uno del grupo y le dirá: No El Gran [[Reino de Bigzha|Bigssa]] se equivoca. A las bestias no se las toca, porque son las que mantienen el flujo y el mecanismo y los engranajes y el flujo y las piezas de la maquinaria del tiempo funcionando.
 
 Luego se pierde en locura y vuelve a gritar.
 
@@ -49,6 +49,22 @@ Un ladronzuelo les tratará de robar a quien esté último. Es un check de perce
 
 Llegan al lugar donde Sam los estaba llevando, luego de dar varias vueltas en el enmarañado sistema de túneles y puentes.
 
-Un hombre viejo de pinta sospechosa
+Un hombre viejo de pinta sospechosa: [[Durvan Marlketnx]] 
 
-![[Pasted image 20261205140311.png|405]]
+Quien los recibe en su tienda. 
+
+Voz rasposa medio española
+
+-Bienvenidosss... Señorita Sam y compañía... Veo que su grupo se agrandó...
+Sam le responde: No realmente, solo estamos en contrato...
+A lo que Durvan responde:
+-Qué se les ofrece? Tengo anillos nuevos, un cargamento de SendStones recíen traído de las guerras del norte... Polvo de hadas si se quieren divertir...
+
+SendStones 10G
+Anillos Mágicos 25G. Tirar un d20 y si es 15 o más algo bueno y si no, una verga
+Polvo de hadas 5G el gramo.
+
+-También Tengo una Haversack ligeramente manchada de sangre 400G
+
+Entra otro tipo a la tienda, encapuchado y con el símbolo del [[Culto de las Bestias]] tatuado en el hombro
+
