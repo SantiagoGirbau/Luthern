@@ -15,9 +15,9 @@ Al día siguiente, después de pasar un rato con la familia de Prim, arreglaron 
 Sesión 6.md
 
 
-Llegan a [[HighBoard]] 
+Llegan a [[HighPort]] 
 
-(Descripción de [[HighBoard]])
+(Descripción de [[HighPort]])
 
 Lo primero que los recibe es un grupo de loquitos gritando en un plaza diciendo 
 
@@ -35,11 +35,20 @@ Al bajar el escenario cambia, Abajo existe un sistema enorme de túneles habitad
 
 El lugar es completamente diferente, residuos por todos lados, gente en situación de calle, drogadictos, venta de armas, esclavos, prostitución...
 
-Alguna mujer se acerca a Aslan y le dice "Quieres pasar un buen rato sin armadura Guapetón?" Aslan probablemente la rechaza y luego va a [[Agustin|Hasta]] ¿Y tu, te quieres divertir? Eso va a estar gracioso.
+Alguna mujer se acerca a [[Flawa|Aslan]] y le dice "Quieres pasar un buen rato sin armadura Guapetón?" Aslan probablemente la rechaza y luego va a [[Agustin|Hasta]] ¿Y tu, te quieres divertir? Eso va a estar gracioso.
 
 Pasan por un mercado de esclavos, tienen a un par de hombres colgados de cadenas del techo atados y a una mujer atada al piso. El dueño de la tienda los mira pasar pero no les ofrece nada ni les da la hora.
 
 Este lugar apesta. A desagüe, mierda, porro, semen seco y barro.
 
+Sam les dice: 
+-No se separen y no tendremos problemas.
 
+Un ladronzuelo les tratará de robar a quien esté último. Es un check de percepción. Lo pueden cagar a palos, si lo intentan Aegis los detendrá. Sam les explicará
+-Miren alrededor, los que están fuera de lugar aquí somos nosotros...
 
+Llegan al lugar donde Sam los estaba llevando, luego de dar varias vueltas en el enmarañado sistema de túneles y puentes.
+
+Un hombre viejo de pinta sospechosa
+
+![[Pasted image 20261205140311.png|405]]
