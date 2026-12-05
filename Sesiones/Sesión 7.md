@@ -70,4 +70,18 @@ Les dicen qué buscan
 
 Entra otro tipo a la tienda, encapuchado y con el símbolo del [[Culto de las Bestias]] tatuado en el hombro
 
-No dice nada hasta que Durvan les dice "Esperen un segundo..."
+No dice nada hasta que Durvan les dice "Esperen un segundo..." y se van a una parte aislada.
+
+Hablan por un par de segundos y el tipo encapuchado golpea fuerte la pared dejando una marca. Durvan ni se inmuta y extiende la mano. El encapuchado le tira unas cuantas monedas al pecho que Durvan agarra con destreza y el tipo se va.
+
+-Disculpen eso, Tenía una cita previa.
+
+Ahora si... Sus documentos verdad? Tengo que conseguir el papel, armarlos a medida y hacerlos sellar por un colega... Mientras cuenta con los dedos.
+
+-10 de oro cada uno es un precio justo...
+
+Sam los mira. Si tienen la plata god, si no, Durvan les puede recomendar trabajos ilegales.
+
+-Ese tipo que acaba de salir, (Ahora mismo está afuera aún hablando con alguien más)
+
+-Forma parte de una especie de culto... Es malo para el negocio 
