@@ -31,6 +31,9 @@ Pueden tratar de hacerlo por derecha o comprarlos, Todos los documentos costará
 
 Caminan por la espectacular ciudad hasta llegar a una simple escalera de mano que desciende hacia un canal.
 
+Susurro del mar se aparta. -Llamaremos demasiado la atención ahí. Dice [[Lyra Torie|Lyra]]. 
+Buscaremos pasajes económicos. Nos hospedaremos ahí. Señala una posada llamada "Pingo Fiel"
+
 Al bajar el escenario cambia, Abajo existe un sistema enorme de túneles habitados por la parte social baja de la ciudad.
 
 El lugar es completamente diferente, residuos por todos lados, gente en situación de calle, drogadictos, venta de armas, esclavos, prostitución...
@@ -76,12 +79,19 @@ Hablan por un par de segundos y el tipo encapuchado golpea fuerte la pared dejan
 
 -Disculpen eso, Tenía una cita previa.
 
-Ahora si... Sus documentos verdad? Tengo que conseguir el papel, armarlos a medida y hacerlos sellar por un colega... Mientras cuenta con los dedos.
+Ahora si... Sus documentos verdad? Tengo que conseguir el papel especial, armarlos a medida y hacerlos sellar por un colega... Mientras cuenta con los dedos.
 
 -10 de oro cada uno es un precio justo...
 
-Sam los mira. Si tienen la plata god, si no, Durvan les puede recomendar trabajos ilegales.
+Sam los mira. Si tienen la plata god, si no, Durvan les puede recomendar trabajos ilegales. O pueden vender las [[Piedras Fosforescentes]] aunque no son tan caras (2 de plata)
 
 -Ese tipo que acaba de salir, (Ahora mismo está afuera aún hablando con alguien más)
 
--Forma parte de una especie de culto... Es malo para el negocio 
+-Forma parte de una especie de culto... Es malo para el negocio... Si lo siguen y encuentran dónde es su guarida estoy dispuesto a reducir en 2 de oro el costo de cada documento...
+
+-Aparte de eso, por si no sabían, hay un coliseo nocturno en los canales... 4 equipos de 5 en las alcantarillas 
+
+-Hoy es la primera ronda y el premio es 70 de oro con entrada de 10 por equipo...
+
+-Además tengo que ir a cobrar una deuda a un noble arriba... Obviamente no serán recibidos como invitados...
+
