@@ -69,16 +69,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mecánicas y Notas/Pack Tactics ++.md",
+                "file": "Objetos Hombrew/Objetos Mágicos/Objeto Mágico.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pack Tactics ++"
+              "title": "Objeto Mágico"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -307,10 +306,11 @@
       "fantasy-content-generator:Fantasy Generators": false
     }
   },
-  "active": "b64e2cbd89fb06b9",
+  "active": "dc146d9564418fda",
   "lastOpenFiles": [
-    "Sesiones/Sesión 7.md",
+    "Objetos Hombrew/Objetos Mágicos/Objeto Mágico.md",
     "Mecánicas y Notas/Pack Tactics ++.md",
+    "Sesiones/Sesión 7.md",
     "Agrupaciones y Gremios/Nueva Baza.md",
     "Objetos Hombrew/Materiales/Piedras Fosforescentes.md",
     "Lugares/Reinos/Reinos del Norte/Reino de Thole/Ciudades y pueblos/Thalea/NPCS/Durvan Marlketnx.md",
@@ -342,7 +342,6 @@
     "Anillo de celos Sublte.png",
     "Lugares/Reinos/Reino de Bigzha/Ciudades y Pueblos/Bohsse/NPCS/Familia Corvo/Aegis de Corvo.md",
     "Lugares/Reinos/Reino de Austris/Reino de Austris.md",
-    "[[Reino.md",
     "Fotos/Valdo Stanley.png",
     "Fotos/biggsa.png",
     "Fémur.pdf",

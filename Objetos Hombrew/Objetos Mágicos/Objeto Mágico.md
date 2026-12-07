@@ -6,3 +6,4 @@ tags:
   - Objeto
 Estado:
 ---
+Ideas para objetos en el futuro:
